@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UltronDroid</string>
+    <string name="accessibility_service_label">UltronDroid Screen Assistant</string>
+    <string name="notification_listener_label">UltronDroid Chat Notification Listener</string>
+    <string name="accessibility_service_description">Mengizinkan UltronDroid membaca teks layar yang disensor serta menjalankan navigasi otomatis (kembali, beranda, gulir, dan klik) saat disetujui pengguna.</string>
+</resources>
